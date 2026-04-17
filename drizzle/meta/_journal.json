@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1771337104679,
+      "tag": "0000_sudden_zuras",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1771337182620,
+      "tag": "0001_loud_marauders",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1771371721594,
+      "tag": "0002_slimy_the_watchers",
+      "breakpoints": true
+    }
+  ]
+}

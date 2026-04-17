@@ -1,0 +1,22 @@
+{
+  "query": "SELECT name, COUNT(*) as cnt FROM communities GROUP BY name HAVING cnt > 1; SELECT id, name FROM communities WHERE name LIKE '%Damac Hills%' ORDER BY name;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2JRDwreuvL4BPzu.ffc2ec192d74 --database SF4Ht7Dv5V4PyEnMzzyNvF --execute SELECT name, COUNT(*) as cnt FROM communities GROUP BY name HAVING cnt > 1; SELECT id, name FROM communities WHERE name LIKE '%Damac Hills%' ORDER BY name;",
+  "rows": [
+    {
+      "id": "8",
+      "name": "Damac Hills"
+    },
+    {
+      "id": "26",
+      "name": "Damac Hills 2"
+    },
+    {
+      "id": "40",
+      "name": "Trump Estate Damac Hills"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\n8\tDamac Hills\n26\tDamac Hills 2\n40\tTrump Estate Damac Hills\n",
+  "stderr": "",
+  "execution_time_ms": 1797
+}

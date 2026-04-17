@@ -1,0 +1,18 @@
+{
+  "query": "SELECT partyType, COUNT(*) as cnt FROM properties WHERE partyType IS NOT NULL AND partyType != '' GROUP BY partyType ORDER BY cnt DESC LIMIT 20;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2JRDwreuvL4BPzu.ffc2ec192d74 --database SF4Ht7Dv5V4PyEnMzzyNvF --execute SELECT partyType, COUNT(*) as cnt FROM properties WHERE partyType IS NOT NULL AND partyType != '' GROUP BY partyType ORDER BY cnt DESC LIMIT 20;",
+  "rows": [
+    {
+      "partyType": "Buyer",
+      "cnt": "10555"
+    },
+    {
+      "partyType": "Seller",
+      "cnt": "7585"
+    }
+  ],
+  "messages": [],
+  "stdout": "partyType\tcnt\nBuyer\t10555\nSeller\t7585\n",
+  "stderr": "",
+  "execution_time_ms": 1629
+}

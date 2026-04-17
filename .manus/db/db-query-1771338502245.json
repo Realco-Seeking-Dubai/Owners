@@ -1,0 +1,25 @@
+{
+  "query": "SELECT COUNT(*) as total_properties FROM properties; SELECT COUNT(*) as total_contacts FROM contacts; SELECT COUNT(DISTINCT contactId) as contacts_with_props FROM properties;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2JRDwreuvL4BPzu.ffc2ec192d74 --database SF4Ht7Dv5V4PyEnMzzyNvF --execute SELECT COUNT(*) as total_properties FROM properties; SELECT COUNT(*) as total_contacts FROM contacts; SELECT COUNT(DISTINCT contactId) as contacts_with_props FROM properties;",
+  "rows": [
+    {
+      "total_properties": "28328"
+    },
+    {
+      "total_properties": "total_contacts"
+    },
+    {
+      "total_properties": "23188"
+    },
+    {
+      "total_properties": "contacts_with_props"
+    },
+    {
+      "total_properties": "23188"
+    }
+  ],
+  "messages": [],
+  "stdout": "total_properties\n28328\ntotal_contacts\n23188\ncontacts_with_props\n23188\n",
+  "stderr": "",
+  "execution_time_ms": 2041
+}
