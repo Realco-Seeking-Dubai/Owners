@@ -1,0 +1,1 @@
+ALTER TABLE `agents` MODIFY COLUMN `agentRole` enum('agent','listing_admin','admin','collaborator','external_payee','client') DEFAULT 'agent';

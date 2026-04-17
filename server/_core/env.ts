@@ -1,0 +1,17 @@
+export const ENV = {
+  appId: process.env.VITE_APP_ID ?? "",
+  cookieSecret: process.env.JWT_SECRET ?? "",
+  databaseUrl: process.env.DATABASE_URL ?? "",
+  oAuthServerUrl: process.env.OAUTH_SERVER_URL ?? "",
+  ownerOpenId: process.env.OWNER_OPEN_ID ?? "",
+  isProduction: process.env.NODE_ENV === "production",
+  forgeApiUrl: process.env.BUILT_IN_FORGE_API_URL ?? "",
+  forgeApiKey: process.env.BUILT_IN_FORGE_API_KEY ?? "",
+  databricksHost: process.env.DATABRICKS_HOST ?? "",
+  databricksToken: process.env.DATABRICKS_TOKEN ?? "",
+  databricksWarehouseId: process.env.DATABRICKS_WAREHOUSE_ID ?? "",
+  databricksCatalog: process.env.DATABRICKS_CATALOG ?? "",
+  databricksSchema: process.env.DATABRICKS_SCHEMA ?? "",
+  mondayApiKey: process.env.MONDAY_API_KEY ?? "",
+  geminiApiKey: process.env.GEMINI_API_KEY ?? "",
+};
