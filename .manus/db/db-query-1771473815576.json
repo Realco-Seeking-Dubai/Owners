@@ -1,0 +1,13 @@
+{
+  "query": "SELECT COUNT(*) as remaining_dupes FROM (\n  SELECT contactId, communityName, COUNT(*) as cnt \n  FROM contact_communities \n  GROUP BY contactId, communityName \n  HAVING cnt > 1\n) t;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2JRDwreuvL4BPzu.ffc2ec192d74 --database SF4Ht7Dv5V4PyEnMzzyNvF --execute SELECT COUNT(*) as remaining_dupes FROM (\n  SELECT contactId, communityName, COUNT(*) as cnt \n  FROM contact_communities \n  GROUP BY contactId, communityName \n  HAVING cnt > 1\n) t;",
+  "rows": [
+    {
+      "remaining_dupes": "0"
+    }
+  ],
+  "messages": [],
+  "stdout": "remaining_dupes\n0\n",
+  "stderr": "",
+  "execution_time_ms": 1736
+}
